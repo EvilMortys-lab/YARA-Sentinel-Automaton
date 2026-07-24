@@ -1,0 +1,8 @@
+.env
+__pycache__/
+*.pyc
+.state/
+quarantine/
+work/
+*.log
+*.zip
